@@ -42,13 +42,17 @@ When an employee moves from HR to IT, adding them to the IT group without removi
 | Real-time employee job change | Emergency Mover | On demand |
 | Real-time employee termination | Leaver | On demand |
 
-The three scheduled workflows are all enabled.
+The three scheduled workflows, all enabled:
+
+![Scheduled lifecycle workflows](mocorperate%20workflow.png)
 
 ### Joiner
 
 1. Enable user account
 2. Send welcome email
 3. Add user to groups
+
+![Joiner workflow tasks](mocorperate%20onboarding%20automation.png)
 
 ### Mover
 
@@ -58,6 +62,10 @@ Both the HR and IT workflows run the same four tasks:
 2. Remove all access package assignments for user
 3. Add user to groups
 4. Remove user from selected groups
+
+![HR Mover workflow tasks](mocorperate%20hr%20group%20change.png)
+
+![IT Mover workflow tasks](mocorperate%20group%20change.png)
 
 ### Emergency Mover
 
@@ -87,6 +95,8 @@ I used a test user, Aishai Clentika, and checked the results in the Entra audit 
 | 1:34 PM | User added to group | Success |
 
 One license change at 1:34 PM was logged as a failure, alongside a successful one at the same time.
+
+![Test user audit log](mocorperate%20user%20audit.png)
 
 ## 6. Challenges
 
